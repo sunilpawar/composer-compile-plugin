@@ -16,7 +16,7 @@ use Symfony\Component\Console\Output\OutputInterface;
 class CompileWatchCommand extends \Composer\Command\BaseCommand
 {
 
-    protected function configure()
+    protected function configure(): void
     {
         parent::configure();
 

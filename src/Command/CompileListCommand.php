@@ -13,7 +13,7 @@ use Symfony\Component\Console\Output\OutputInterface;
 class CompileListCommand extends \Composer\Command\BaseCommand
 {
 
-    protected function configure()
+    protected function configure(): void
     {
         parent::configure();
 
